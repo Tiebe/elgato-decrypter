@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "elgato-decrypter"
+version = "1.0.0"
+authors = [
+  { name = "Tiebe", email = "tiebe@groosman.nl" },
+]
+description = "A tool to decrypt Elgato Stream Deck manifest files and plugin packages."
+readme = "README.md"
+requires-python = ">=3.8"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+]
+dependencies = [
+    "cryptography>=41.0.0",
+    "cbor2>=5.4.0",
+]
+license = "MIT"
+license-files = ["LICEN[CS]E*"]
+
+[project.urls]
+"Homepage" = "https://github.com/Tiebe/elgato-decrypter"
+"Bug Tracker" = "https://github.com/Tiebe/elgato-decrypter/issues"
+
+[project.scripts]
+elgato-decrypter = "elgato_decrypter.__main__:main"
